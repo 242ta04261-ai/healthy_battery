@@ -1,0 +1,6 @@
+Battery Health Test
+-------------------
+Voltage = 10 V, Healthy = 0
+Voltage = 12 V, Healthy = 1
+Voltage = 14 V, Healthy = 1
+Voltage = 15 V, Healthy = 0
